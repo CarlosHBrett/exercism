@@ -1,0 +1,12 @@
+# Extensiones de archivos de sistema
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# Carpetas de editores
+.vscode/
+.idea/
+
+# Archivos específicos de Exercism (opcional)
+.exercism/
